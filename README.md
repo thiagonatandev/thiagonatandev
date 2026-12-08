@@ -26,16 +26,6 @@
 - Prefiro a solução simples, com testes e métricas para provar que funciona
 - Português nativo, inglês C1
 
-## No GitHub
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=thiagonatandev&show_icons=true&locale=pt-br&hide_border=true&card_width=467&theme=github_dark">
-  <img alt="Estatísticas no GitHub" src="https://github-readme-stats.vercel.app/api?username=thiagonatandev&show_icons=true&locale=pt-br&hide_border=true&card_width=467" width="49%">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=thiagonatandev&layout=compact&locale=pt-br&hide_border=true&card_width=467&theme=github_dark">
-  <img alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thiagonatandev&layout=compact&locale=pt-br&hide_border=true&card_width=467" width="49%">
-</picture>
 
 <!--
 ## Projetos
