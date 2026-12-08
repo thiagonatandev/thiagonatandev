@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="t">
+  <title id="t">Thiago Natan — Backend para sistemas que movem dinheiro</title>
+  <rect x="0.5" y="0.5" width="1279" height="359" rx="12" fill="#151B23" stroke="#3D444D"/>
+  <g stroke="#232833" stroke-width="1">
+    <path d="M1000 60H1220M1000 120H1220M1000 180H1220M1000 240H1220M1000 300H1220"/>
+    <path d="M1040 30V330M1100 30V330M1160 30V330M1220 30V330"/>
+  </g>
+  <circle cx="1100" cy="180" r="6" fill="#3DDC97"/>
+  <text x="64" y="92" fill="#9AA3B2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" letter-spacing="2">THIAGO NATAN · DESENVOLVEDOR FULLSTACK</text>
+  <text x="64" y="170" fill="#F2F3F5" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="-1">Backend para sistemas</text>
+  <text x="64" y="240" fill="#F2F3F5" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="-1">que movem <tspan fill="#3DDC97">dinheiro.</tspan></text>
+  <text x="64" y="304" fill="#D7DBE2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22">Pix · Boleto · Cartão · Recorrência · Integrações</text>
+</svg>
